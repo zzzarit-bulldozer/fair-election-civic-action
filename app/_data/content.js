@@ -525,6 +525,27 @@ export const timeline = [
       { src: '/images/history/session-24/field-15.webp', width: 1920, height: 1440, alt: '손팻말과 확성기를 놓은 테이블 뒤에서 대형 태극기를 들어 올린 참가자들', label: '현장 테이블과 대형 태극기' },
     ],
   },
+  {
+    date: '2026. 11. 28',
+    session: '25회차',
+    time: '17:00',
+    place: '인계동 나혜석거리',
+    title: '추워도 합니다',
+    body: '11월 28일 토요일 오후 5시, 수원 인계동 나혜석거리에서 25회차 시민행동이 열렸습니다. 추운 저녁에도 참가자들은 분수 옆에 천막을 세우고 손팻말을 들었습니다. 상점가 불빛 아래 태극기를 펼친 모습을 사진으로 남겼습니다.',
+    posters: [
+      { src: '/images/posters/suwon-action-25-main.webp', width: 1055, height: 1491, alt: '공정선거시민행동 25회차 수원 포스터. 2026년 11월 28일 토요일 오후 5시, 인계동 나혜석거리', label: '대표 포스터' },
+    ],
+    photos: [
+      { src: '/images/history/session-25/field-01.webp', width: 1920, height: 1440, alt: '나혜석거리 분수 옆 천막과 태극기, 손팻말을 든 참가자들', label: '천막과 분수 주변 전경' },
+      { src: '/images/history/session-25/field-02.webp', width: 1920, height: 1440, alt: '나혜석거리 천막 앞에 놓인 손팻말과 확성기, 위로 펄럭이는 태극기', label: '천막 정면에서 본 현장' },
+      { src: '/images/history/session-25/field-03.webp', width: 1920, height: 1440, alt: '나혜석거리 표지석 옆에서 손팻말을 들고 태극기와 성조기를 펼친 모습', label: '표지석 앞 손팻말과 깃발' },
+      { src: '/images/history/session-25/field-04.webp', width: 1920, height: 1440, alt: '분수 건너편에서 본 천막과 밤하늘로 펼쳐진 대형 태극기', label: '분수 건너편의 태극기' },
+      { src: '/images/history/session-25/field-05.webp', width: 1920, height: 1440, alt: '붉은 모자를 쓴 참가자가 분수 옆에서 커다란 태극기를 펼치는 모습', label: '광장 위로 펼쳐진 태극기' },
+      { src: '/images/history/session-25/field-06.webp', width: 1920, height: 1440, alt: '상점 조명을 배경으로 나란히 펄럭이는 대형 태극기 두 장', label: '상점가 위 태극기 두 장' },
+      { src: '/images/history/session-25/field-07.webp', width: 1440, height: 1920, alt: '참가자가 대각선으로 깃대를 들어 올리자 왼쪽으로 펼쳐진 태극기', label: '대각선으로 펼쳐진 태극기' },
+      { src: '/images/history/session-25/field-08.webp', width: 1440, height: 1920, alt: '붉은 모자를 쓴 참가자가 상점가 앞에서 세워 든 대형 태극기', label: '밤하늘로 세운 태극기' },
+    ],
+  },
 ];
 
 export const olgongTwoCut = {
