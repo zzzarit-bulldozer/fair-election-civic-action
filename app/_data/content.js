@@ -546,6 +546,40 @@ export const timeline = [
       { src: '/images/history/session-25/field-08.webp', width: 1440, height: 1920, alt: '붉은 모자를 쓴 참가자가 상점가 앞에서 세워 든 대형 태극기', label: '밤하늘로 세운 태극기' },
     ],
   },
+  {
+    date: '2026. 12. 05',
+    session: '26회차',
+    time: '17:00',
+    place: '인계동 나혜석거리',
+    title: '비 내린 나혜석거리의 26회차',
+    body: '12월 5일 토요일, 수원 인계동 나혜석거리에서 26회차 시민행동이 열렸습니다. 비에 젖은 분수 주변에 천막과 태극기가 놓였고, 참가자들은 우비와 우산을 챙겨 현장에 함께했습니다.',
+    posters: [
+      { src: '/images/posters/suwon-action-26-main.webp', width: 1055, height: 1491, alt: '공정선거시민행동 26회차 수원 포스터. 2026년 12월 5일 토요일 오후 5시, 인계동 나혜석거리', label: '대표 포스터' },
+    ],
+    photos: [
+      { src: '/images/history/session-26/field-01.webp', width: 1920, height: 1440, alt: '나혜석거리 표지석 옆 천막과 태극기', label: '표지석 옆 현장' },
+      { src: '/images/history/session-26/field-02.webp', width: 1920, height: 1440, alt: '분수 너머로 보이는 천막과 우산을 쓴 사람들', label: '분수 너머 현장' },
+      { src: '/images/history/session-26/field-03.webp', width: 1920, height: 1440, alt: '비에 젖은 광장과 상점가 앞의 태극기', label: '비 내린 광장의 태극기' },
+      { src: '/images/history/session-26/field-04.webp', width: 1920, height: 1440, alt: '천막 주변에 우비를 입고 서 있는 참가자들', label: '우비와 우산' },
+    ],
+  },
+  {
+    date: '2026. 12. 12',
+    session: '27회차',
+    time: '17:00',
+    place: '인계동 나혜석거리',
+    title: '나혜석거리의 27회차 현장과 길거리 조사',
+    body: '12월 12일 토요일, 수원 인계동 나혜석거리에서 27회차 시민행동이 열렸습니다. 분수 주변에 태극기와 현장 안내물을 설치했고, 천막 아래에는 스티커로 의견을 남기는 길거리 조사판이 놓였습니다.',
+    posters: [
+      { src: '/images/posters/suwon-action-27-main.webp', width: 1055, height: 1491, alt: '공정선거시민행동 27회차 수원 포스터. 2026년 12월 12일 토요일 오후 5시, 인계동 나혜석거리', label: '대표 포스터' },
+    ],
+    photos: [
+      { src: '/images/history/session-27/field-01.webp', width: 1920, height: 1440, alt: '분수 옆 천막 위로 여러 태극기가 펼쳐진 저녁 풍경', label: '분수 앞 저녁 전경' },
+      { src: '/images/history/session-27/field-02.webp', width: 1920, height: 1440, alt: '상점가를 배경으로 태극기와 손팻말을 든 참가자들', label: '상점가 앞 현장' },
+      { src: '/images/history/session-27/field-03.webp', width: 1920, height: 1440, alt: '천막 아래에 설치된 스티커 방식의 길거리 조사판', label: '현장 조사판' },
+      { src: '/images/history/session-27/field-04.webp', width: 1920, height: 1440, alt: '나혜석거리 표지석과 행사 테이블이 함께 보이는 광장', label: '표지석과 광장 전경' },
+    ],
+  },
 ];
 
 export const olgongTwoCut = {
