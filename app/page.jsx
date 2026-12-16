@@ -38,8 +38,8 @@ export default function HomePage() {
           <div className="hero-content">
             <p className="eyebrow hero-eyebrow"><span /> GYEONGGI YOUTH ACTION</p>
             <h1 id="hero-title">
-              <span>공정한 한 표,</span>
-              <span>자유로운 선택. <em>끝까지 지킵니다.</em></span>
+              <span>공정하고 자유로운</span>
+              <span>대한민국 <em>끝까지 지킵니다.</em></span>
             </h1>
             <p className="hero-copy">듣고, 묻고, 확인하고, 함께 뛰겠습니다.</p>
             <ul className="hero-proof" aria-label="활동 원칙">

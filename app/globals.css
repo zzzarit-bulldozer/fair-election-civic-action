@@ -355,7 +355,7 @@ a:focus-visible {
 .hero h1 {
   max-width: 890px;
   margin: 0;
-  font-size: clamp(54px, 7.4vw, 122px);
+  font-size: clamp(54px, 7.4vw, 98px);
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: 0;
@@ -385,7 +385,7 @@ a:focus-visible {
 }
 
 .hero h1 em {
-  display: inline-block;
+  display: block;
 }
 
 .hero-copy {
@@ -4766,7 +4766,7 @@ body.is-gallery-open {
   }
 
   .hero h1 {
-    font-size: clamp(44px, 13.4vw, 52px);
+    font-size: clamp(32px, 10.8vw, 52px);
     line-height: 1.08;
   }
 
