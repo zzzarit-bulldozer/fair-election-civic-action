@@ -12,6 +12,7 @@ import { createHomeJsonLd } from './_lib/seo';
 import { assetPath } from './_lib/site';
 
 export default function HomePage() {
+  const survey = timeline.find((item) => item.session === '27회차');
   const march = timeline.find((item) => item.session === '21회차');
   const marchGallery = march ? [0, 6, 4, 13].map((index) => march.photos[index]).filter(Boolean) : [];
   const civicReport = reports.find((item) => item.id === 'newsis-suwon-20260613') ?? reports[0];
@@ -48,12 +49,48 @@ export default function HomePage() {
               <li>평화적 참여</li>
             </ul>
             <div className="hero-actions">
+              <a className="text-link" href="#suwon-survey">수원 길거리 조사 <span>↓</span></a>
               <a className="text-link" href="#suwon-march">21회차 행진 기록 <span>↓</span></a>
               <Link className="text-link" href="/about">단체 소개 보기 <span>↗</span></Link>
             </div>
           </div>
           <div className="hero-index" aria-hidden="true"><span>01</span><span>SCROLL TO ACT</span></div>
         </section>
+
+        {survey ? (
+          <section className="march-feature survey-feature" id="suwon-survey" aria-labelledby="survey-title">
+            <div className="march-feature-inner">
+              <div className="march-feature-intro">
+                <p className="march-feature-kicker">
+                  <span>FIELD RECORD / 27</span>
+                  <time dateTime={toIsoDate(survey.date)}>{survey.date} · 수원 {survey.place}</time>
+                </p>
+                <h2 id="survey-title">거리의 민심,<br /><em>별 하나에 담다</em></h2>
+                <p className="march-feature-route">조희대 대법원장 탄핵, 찬성인가요? 반대인가요?</p>
+                <p className="survey-story">나혜석거리에서 2시간 동안 진행한 조사에 시민들이 직접 참여해 찬성 또는 반대 칸에 별 스티커를 붙였습니다. 두 조사판 모두 반대 쪽에 별이 더 많이 모였습니다.</p>
+                <p className="march-feature-meta">현장에서 자율적으로 참여한 분들의 의견으로, 수원시민 전체의 여론을 대표하지 않습니다.</p>
+                <Link className="march-feature-cta" href="/history#session-27">27회차 현장 기록 보기 <span aria-hidden="true">↗</span></Link>
+              </div>
+
+              <figure className="survey-board">
+                <a href={assetPath('/images/history/session-27/survey-boards.webp')}>
+                  <Image src={assetPath('/images/history/session-27/survey-boards.webp')} alt="조희대 대법원장 탄핵 찬성과 반대 칸에 별 스티커가 붙은 수원 길거리 조사판 두 개" width={2120} height={1451} sizes="(max-width: 760px) 100vw, 58vw" />
+                  <span>조사판 크게 보기 ↗</span>
+                </a>
+                <figcaption>왼쪽은 진행자가 손에 들고 있던 조사판이고, 오른쪽은 시민들이 자유롭게 참여한 무인 투표판입니다.</figcaption>
+              </figure>
+
+              <div className="survey-photos">
+                {[survey.photos[3], survey.photos[2], survey.photos[0]].map((photo) => (
+                  <figure className="march-feature-photo" key={photo.src}>
+                    <Image src={assetPath(photo.src)} alt={photo.alt} fill sizes="(max-width: 760px) 45vw, 30vw" />
+                    <figcaption>{photo.label}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         {march ? (
           <section className="march-feature" id="suwon-march" aria-labelledby="march-feature-title">
